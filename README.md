@@ -1,6 +1,6 @@
 # Johnny Nguyen
 
-Hi, I'm Johnny. I'm a Data Science student at UCF, class of 2027. 
+Hi, I'm Johnny. I'm a Data Science student at UCF.
 
 ## Tech
 
