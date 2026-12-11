@@ -4,7 +4,7 @@ Hi, I'm Johnny. I'm a Data Science student at UCF.
 
 ## Tech
 
-Python · SQL · R · Pandas · Scikit-learn · PyTorch · TypeScript · React · Next.js · FastAPI · AWS
+Python · SQL · R · Pandas · Scikit-learn · TypeScript · React · Next.js
 
 ## Contact
 
